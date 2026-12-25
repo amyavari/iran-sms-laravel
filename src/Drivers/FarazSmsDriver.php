@@ -13,7 +13,7 @@ use Illuminate\Support\Facades\Http;
 /**
  * @internal
  *
- * @see https://docs.iranpayamak.com/ or https://docs2.farazsms.com/
+ * @see https://docs.farazsms.com/
  */
 final class FarazSmsDriver extends Driver
 {
